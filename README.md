@@ -1,6 +1,6 @@
-# VayLoan
+# Vay Loan
 
-VayLoan.Com is a Vietnamese financial comparison platform that helps users search and compare financial products in a simple, transparent and convenient way.
+Vay Loan (vayloan.com) is a Vietnamese financial comparison platform that helps users search and compare financial products in a simple, transparent and convenient way.
 
 Our content focuses on:
 
